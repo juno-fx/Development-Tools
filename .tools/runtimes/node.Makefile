@@ -13,11 +13,11 @@ install:
 	@ pnpm install
 
 lint:
-	@ yarn run prettier -c src
-	@ yarn next lint
+	@ pnpm exec prettier -c src
+	@ pnpm exec eslint src
 
 format:
-	@ yarn run prettier --write src
-	@ yarn next lint --fix
+	@ pnpm exec prettier --write src
+	@ pnpm exec eslint src --fix
 
 check: lint format
